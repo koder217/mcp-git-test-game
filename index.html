@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dot Tap</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#10141c;color:#eee;text-align:center}
+#field{position:relative;width:min(90vw,480px);height:320px;margin:16px auto;background:#1b2230;border-radius:8px;overflow:hidden}
+#dot{position:absolute;width:40px;height:40px;border-radius:50%;background:#ff7a59;border:0;padding:0;cursor:pointer}
+</style>
+</head>
+<body>
+<h1>Dot Tap</h1>
+<p>Score: <span id="score">0</span></p>
+<div id="field"><button id="dot" aria-label="Tap the dot"></button></div>
+<script src="game.js"></script>
+</body>
+</html>

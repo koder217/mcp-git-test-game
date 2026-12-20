@@ -1,0 +1,9 @@
+{
+  "$schema": "https://getslopper.com/schemas/slopper.v1.json",
+  "manifestVersion": 1,
+  "creator": "maker-five",
+  "titleId": "3a942918-d0fa-4048-8010-cfd7fc59928d",
+  "version": "1.0.0",
+  "build": { "type": "static", "outputDir": "." },
+  "capabilities": []
+}
